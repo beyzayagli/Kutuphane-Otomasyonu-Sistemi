@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="KutuphaneOtomasyonu:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/KutuphaneOtomasyonu_jar</output-path>
+    <root id="archive" name="KutuphaneOtomasyonu.jar">
+      <element id="module-output" name="KutuphaneOtomasyonu" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/../mysql-connector-j-9.5.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
